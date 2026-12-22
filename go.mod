@@ -5,7 +5,7 @@ go 1.26.0
 tool golang.org/x/tools/cmd/stringer
 
 require (
-	cloud.google.com/go/cloudsqlconn v1.27.3
+	cloud.google.com/go/cloudsqlconn v1.27.4
 	cloud.google.com/go/secretmanager v1.26.0
 	github.com/ClickHouse/clickhouse-go/v2 v2.53.0
 	github.com/alicebob/miniredis/v2 v2.38.0
@@ -18,7 +18,7 @@ require (
 	github.com/go-redsync/redsync/v4 v4.18.2
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/google/uuid v1.6.0
-	github.com/jackc/pgx/v5 v5.13.1-0.20261201022349-91e614867db0
+	github.com/jackc/pgx/v5 v5.13.1-0.20261212160350-e2af963a22ae
 	github.com/mitchellh/mapstructure v1.5.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/shirou/gopsutil/v4 v4.26.11
